@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "jam-ember-rail-0e6718fd",
+  "title": "Ember Rail",
+  "platform": "gbc",
+  "status": "development",
+  "supportedHardware": [
+    "Game Boy Color",
+    "ModRetro Chromatic"
+  ],
+  "changelog": "CHANGELOG.md",
+  "documents": [
+    "README.md",
+    "TESTING.md",
+    "STATUS.md"
+  ],
+  "builds": [
+    {
+      "rom": "dist/development/jam-ember-rail-0e6718fd-a.gbc",
+      "sha256": "0e6718fdd5de52b61f3ed67f2a648301e85e4e810705e3c62636b817701fc8e8",
+      "version": "0.1.0",
+      "channel": "development",
+      "tests": "Verified matching GBDK builds and controller replays in PyBoy and the Cabinet core."
+    }
+  ],
+  "genre": [
+    "Arcade / rail puzzle"
+  ],
+  "description": "A saw takes the leftmost car. Rotate the train to save the battery, or burn the coal at the back to block two cuts.",
+  "controls": [
+    "Up / Down switch rails. Hold Right for express speed.",
+    "A moves the left car beside the engine. B burns leftmost coal when guard is empty.",
+    "At the fork choose Up for Summit or Down for Delta, then A.",
+    "Start rides, pauses or retries. Select restarts during play. A opens help on the title."
+  ],
+  "instructions": "Keep the battery and one medicine car for Summit, or spend the battery at the fork and deliver two medicine cars to Delta. Bring spare coal to open Delta.",
+  "version": "0.1.0",
+  "screenshots": [
+    "cabinet/screenshots/01.png",
+    "cabinet/screenshots/02.png",
+    "cabinet/screenshots/03.png",
+    "cabinet/screenshots/04.png",
+    "cabinet/screenshots/05.png"
+  ],
+  "repository": "https://github.com/chrisbremmer/ember-rail",
+  "tags": [
+    "Game jam"
+  ],
+  "cover": "cabinet/cover.png"
+}
